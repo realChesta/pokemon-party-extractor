@@ -1,5 +1,5 @@
 import { readFile } from "node:fs/promises";
-import { parsePlatinumSave } from "../parser.js";
+import { parseGen4Save } from "../parser.js";
 
 const path = process.argv[2];
 if (!path) {
@@ -8,5 +8,5 @@ if (!path) {
 }
 
 const bytes = await readFile(path);
-const result = parsePlatinumSave(bytes);
+const result = parseGen4Save(bytes);
 console.log(JSON.stringify(result, null, 2));

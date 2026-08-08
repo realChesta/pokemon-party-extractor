@@ -5,6 +5,7 @@
   "type": "module",
   "scripts": {
     "build:item-map": "node scripts/build-item-map.mjs",
-    "check-save": "node scripts/check-save.mjs"
+    "check-save": "node scripts/check-save.mjs",
+    "test": "node scripts/test-formats.mjs"
   }
 }

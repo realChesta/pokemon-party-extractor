@@ -1,4 +1,4 @@
-import { parsePlatinumSave } from "./parser.js";
+import { parseGen4Save } from "./parser.js";
 import { GEN4_ITEMS } from "./gen4-items.js";
 
 const input = document.querySelector("#file-input");
@@ -126,14 +126,14 @@ async function processFile(file) {
   status.className = "status";
   status.textContent = "Reading and validating the save…";
   try {
-    const parsed = parsePlatinumSave(await file.arrayBuffer());
+    const parsed = parseGen4Save(await file.arrayBuffer());
     status.textContent = "Party found. Resolving names…";
     currentParty = await Promise.all(parsed.party.map(addNames));
     partyElement.replaceChildren(...currentParty.map(renderPokemon));
     fileName.textContent = file.name;
     picker.hidden = true;
     results.hidden = false;
-    status.textContent = `Loaded ${currentParty.length} Pokémon from save partition ${parsed.partition + 1}.`;
+    status.textContent = `${parsed.gameTitle}: loaded ${currentParty.length} Pokémon from save partition ${parsed.partition + 1}.`;
   } catch (error) {
     currentParty = [];
     results.hidden = true;

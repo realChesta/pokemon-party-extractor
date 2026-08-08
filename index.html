@@ -4,21 +4,21 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="theme-color" content="#161824" />
-    <title>Renegade Party Extractor</title>
+    <title>Gen 4 Party Extractor</title>
     <link rel="stylesheet" href="./styles.css" />
   </head>
   <body>
     <main>
       <header class="hero">
-        <p class="eyebrow">Pokémon Renegade Platinum</p>
+        <p class="eyebrow">Pokémon Generation IV</p>
         <h1>Party Extractor</h1>
-        <p class="lede">Turn a melonDS save into a clean, copyable team summary.</p>
+        <p class="lede">Turn a Platinum, HeartGold, or SoulSilver save into a clean team summary.</p>
       </header>
 
       <section id="picker" class="picker" aria-labelledby="picker-title">
         <div class="ball" aria-hidden="true"><span></span></div>
         <h2 id="picker-title">Choose your save</h2>
-        <p>Select the raw <strong>.sav</strong> created by melonDS.</p>
+        <p>Select a raw Platinum or HGSS <strong>.sav</strong> created by melonDS.</p>
         <label class="primary-button">
           Select .sav file
           <input id="file-input" type="file" accept=".sav,.dsv,application/octet-stream" />
@@ -46,12 +46,12 @@
 
         <details>
           <summary>About ROM-hack data</summary>
-          <p>This reads the standard Platinum save structure and names stored Gen 4 IDs. Renegade Platinum may change types, move power, abilities, or other battle behavior; this tool does not run legality checks.</p>
+          <p>This reads the standard Platinum and HGSS save structures and names stored Gen 4 IDs. ROM hacks may change types, move power, abilities, or other battle behavior; this tool does not run legality checks.</p>
         </details>
       </section>
     </main>
 
     <footer>Made for quick “why is this gym leader cooking me?” diagnostics.</footer>
-    <script type="module" src="./app.js?v=4"></script>
+    <script type="module" src="./app.js?v=5"></script>
   </body>
 </html>
