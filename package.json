@@ -1,0 +1,10 @@
+{
+  "name": "renegade-party-extractor",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build:item-map": "node scripts/build-item-map.mjs",
+    "check-save": "node scripts/check-save.mjs"
+  }
+}
