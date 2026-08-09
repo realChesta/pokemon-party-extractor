@@ -84,7 +84,7 @@ function detailedSummary() {
     `Held item: ${pokemon.item}`,
     `Moves: ${pokemon.moves.join(", ")}`,
     `HP: ${pokemon.currentHp}/${pokemon.stats.hp}`,
-    `Stats: ${pokemon.stats.attack} Atk / ${pokemon.stats.def} Def / ${pokemon.stats.specialAttack} SpA / ${pokemon.stats.specialDefense} SpD / ${pokemon.stats.speed} Spe`,
+    `Stats: ${pokemon.stats.attack} Atk / ${pokemon.stats.defense} Def / ${pokemon.stats.specialAttack} SpA / ${pokemon.stats.specialDefense} SpD / ${pokemon.stats.speed} Spe`,
   ].join("\n")).join("\n\n");
 }
 
